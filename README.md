@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="banner.png" alt="Munawer Jabeen | Data Analyst" width="850"/>
+</p>
+
+
 # 📊 Vrinda Store Sales Analysis – 2022  
 
 ## 📝 Project Overview  
